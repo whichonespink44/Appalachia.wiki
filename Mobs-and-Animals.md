@@ -1,5 +1,5 @@
 # Mobs and Animals in Appalachia
-Appalachia adds serval entitirs to the game. This page explains bahaviour and properties of Appalachian Mobs.
+Appalachia adds serval enzities to the game. This page explains bahaviour and properties of Appalachian Mobs.
 
 ## Black Bear
 The Black Bear is very simmilar to the [Vanilla Polar Bear](http://minecraft.gamepedia.com/Polar_Bear). **TODO**: Add more information here.
